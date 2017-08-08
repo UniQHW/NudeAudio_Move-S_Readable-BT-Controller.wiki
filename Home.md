@@ -17,6 +17,7 @@ Circuitry
 
 Code
 ---
+- Project Setup
 - Example
 - move_s_r
 - move_s_r_testing
