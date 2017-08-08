@@ -12,12 +12,12 @@ Circuitry
 ---
 - [Requirements](Requirements)
 - [Tinkering](Tinkering)
-- Pin Out
+- [Pin Out](Pin Out)
 - Set Up
 
 Code
 ---
-- Project Setup
+- [Project Setup](Project Setup)
 - Example
 - move_s_r
 - move_s_r_testing
