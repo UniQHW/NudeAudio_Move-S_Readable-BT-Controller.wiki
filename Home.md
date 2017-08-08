@@ -10,8 +10,8 @@ About
 
 Circuitry
 ---
-- Requirements
-- Tinkering
+- [Requirements](Requirements)
+- [Tinkering](Tinkering)
 - Pin Out
 - Set Up
 
