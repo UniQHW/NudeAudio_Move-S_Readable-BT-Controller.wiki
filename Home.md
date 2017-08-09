@@ -4,22 +4,22 @@ Welcome to this projects wiki!
 
 About
 ---
-- License
-- Brief Description
-- Upcoming plans
+- [License](License)
+- [Brief Overview](Overview)
+- [Upcoming plans](Upcoming)
 
 Circuitry
 ---
 - [Requirements](Requirements)
 - [Tinkering](Tinkering)
 - [Pin Out](PinOut)
-- Set Up
+- [SetUp](Setup)
 
 Code
 ---
 - [Project Setup](ProjectSetup)
-- Example
-- move_s_r
-- move_s_r_testing
+- [Example](Example)
+- [move_s_r](move_s_r)
+- [move_s_r_testing](move_s_r_testing)
 
 Note: Wiki is still being worked on
