@@ -12,7 +12,7 @@ Circuitry
 ---
 - [Requirements](Requirements)
 - [Tinkering](Tinkering)
-- [Pin Out](PinOut)
+- [Pinout](https://github.com/UniQHW/Fritzing-Parts/blob/master/NudeAudio/MoveS/README.md)
 - [SetUp](Setup)
 
 Code
