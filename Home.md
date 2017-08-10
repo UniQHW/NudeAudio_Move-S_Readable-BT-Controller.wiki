@@ -11,8 +11,8 @@ About
 Circuitry
 ---
 - [Requirements](Requirements)
+- [Move S Circuit Board](https://github.com/UniQHW/Fritzing-Parts/blob/master/NudeAudio/MoveS/README.md)
 - [Tinkering](Tinkering)
-- [Pinout](https://github.com/UniQHW/Fritzing-Parts/blob/master/NudeAudio/MoveS/README.md)
 - [SetUp](Setup)
 
 Code
