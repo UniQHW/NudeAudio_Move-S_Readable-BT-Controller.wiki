@@ -11,6 +11,6 @@ The following Fritzing sketches should be used as example :
 - The battery VCC is guarded by a diode
 - All inputs use pull-up resistors
 - The BT_LED light voltage input resistance is larger than it's pull up resistor (in our case it's twice as large)
-- The speaker pins have minimal resistance (this is important as higher resistance reduces reduces volume)
+- The speaker pins have minimal resistance (this is important as higher resistance reduces volume)
 
-If the sketch has been remodeled, all components are functional and the software has been installed, readings from the circuit board should be precise.
+If the sketch has been replicated, all components are functional and the software has been installed, readings from the circuit board should be precise.
