@@ -1,7 +1,7 @@
 # Project Setup
 
-Now I will show you how to setup and use this repository.
-
+In this section, the user is guided trough the procedures necessary to install this library
+ 
 ### Used libraries
 
 As this software makes use of the Interval time stamp structure available under the [UniQHW Arduino Interval Library](https://github.com/UniQHW/Arduino-Definable-Interval), it is necessary to download and install it first.
